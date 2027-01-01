@@ -19,9 +19,9 @@
   },
   "devDependencies": {
     "@electron/rebuild": "^4.2.1",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "@types/node": "^24.19.2",
-    "electron": "^45.4.1",
+    "electron": "^45.8.2",
     "typescript": "^6.0.3"
   }
 }
